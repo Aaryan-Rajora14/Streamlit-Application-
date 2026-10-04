@@ -753,6 +753,7 @@ def main():
             """, unsafe_allow_html=True)
             
             # Quick tips section with CORRECTED furnishing information
+            
             st.header("💡 Tips for Accurate Predictions")
             tip_col1, tip_col2, tip_col3 = st.columns(3)
             
